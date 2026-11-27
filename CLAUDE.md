@@ -175,7 +175,8 @@ Ne pas utiliser D0 et D1 du Nano (liaison série du téléversement).
 * **05.11.2026** : pull-up externe R2 (10 kΩ) ajoutée sur le bouton du pilote v2. Courant maximal estimé à 2 A (limite du bloc secteur, hypothèse de 30 LED de bande à 60 mA). Pistes +5V de 1 mm et plan de masse vérifiés en IPC-2221 pour du cuivre de 35 µm : conformes.
 * **17.11.2026** : PCB pilote v2 reçus et soudés, support DIP 8 à la place de l'ATtiny85 (pas encore en main). Aucun composant du stock Robopoly ne peut le remplacer. Brochage du support et câblage de test avec un Arduino Nano documentés dans « Carte pilote v2 ». Code de test à écrire dans `Test_code_arduino/`.
 * **17.11.2026** : code de test `Test_code_arduino/Test_code_arduino.ino` écrit : séquence rouge, vert, bleu au démarrage, puis 5 modes changés par le bouton (test des couleurs, arc en ciel, chenillard, respiration, éteint), luminosité 40/255, 31 LED (D1 + 30 de bande). Compilé sans erreur pour le Nano (6,5 ko), pas encore testé sur la carte. Broches choisies automatiquement pour l'ATtiny85 (non compilé, ATTinyCore pas installé).
-* **27.11.2026** : `README.md` rédigé (présentation publique : principe, déroulé sur 3 jours, carte pilote v2 et sa BOM, code de test, organisation du repo, licence CC BY NC SA 4.0). Fichier `LICENSE` pas encore ajouté.
+* **27.11.2026** : `README.md` rédigé (présentation publique : principe, déroulé sur 3 jours, carte pilote v2 et sa BOM, code de test, organisation du repo, licence CC BY NC SA 4.0).
+* **27.11.2026** : `LICENSE.txt` ajouté, copie identique de celui des repos Macropad, Kit Botanique et JIG (CC BY NC SA 4.0).
 
 ## Prochaines étapes
 

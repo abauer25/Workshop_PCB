@@ -107,4 +107,4 @@ Comité de Robopoly : comite@robopoly.ch. Permanence au local le lundi soir.
 
 ## Licence
 
-Ce projet est publié sous licence [CC BY NC SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr), comme les autres kits Robopoly.
+Ce projet est publié sous licence [CC BY NC SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.fr), comme les autres kits Robopoly. Le texte complet est dans [LICENSE.txt](LICENSE.txt).
